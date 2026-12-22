@@ -1,0 +1,18 @@
+name: ТамТам
+category: messenger
+owner: VK
+epitaph: Был там. Теперь и там нет
+born: {year: 2017, source: https://vc.ru/services/2744231-tamtam-shutdown}
+summary: >-
+  Мессенджер, который Mail.ru Group (теперь VK) вырастила из «ОК Сообщений» в «Одноклассниках».
+  VK закрыла его, чтобы заняться более перспективными сервисами, туда же перешла команда «ТамТама».
+events:
+  - date: 2026-02-12
+    type: announced
+    text: Пользователи получили рассылку о закрытии.
+    sources: [https://vc.ru/services/2744231-tamtam-shutdown]
+  - date: 2026-02-27
+    type: closed
+    text: День отключения, который назвала VK.
+    sources: [https://www.kommersant.ru/doc/8442129, https://vc.ru/services/2744231-tamtam-shutdown]
+checked: 2026-12-22

@@ -1,0 +1,38 @@
+{% macro icon(category) %}
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+{% if category == 'messenger' %}<path d="M4 5h16v11h-9l-4 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5"/>
+{% elif category == 'social' %}<circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.2"/><path d="M3 19c0-4 2.5-6 6-6s6 2 6 6M16 14.5c3 0 5 1.5 5 4.5"/>
+{% elif category == 'video' %}<path d="M4 9h16v11H4zM4 9l1-4 15-1 .5 4M9 5l1.5 4M14.5 4.5 16 8.5"/>
+{% elif category == 'music' %}<circle cx="7" cy="18" r="2.5"/><circle cx="17" cy="16" r="2.5"/><path d="M9.5 18V6l10-2v12"/>
+{% elif category == 'games' %}<path d="M7 8h10c3 0 4 3 4 6s-1 4-2.5 4S16 15 14.5 15h-5C8 15 7 18 5.5 18S3 17 3 14s1-6 4-6z"/><path d="M8 10v3M6.5 11.5h3M16 11.5h.1"/>
+{% elif category == 'travel' %}<path d="M4 8h16v12H4zM9 8V5h6v3M8 8v12M16 8v12"/>
+{% elif category == 'money' %}<path d="M3 7h18v12H3zM3 11h18M6 15.5h4"/>
+{% elif category == 'work' %}<path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4"/>
+{% elif category == 'search' %}<circle cx="10" cy="10" r="6"/><path d="M14.5 14.5 20 20"/>
+{% else %}<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c3 3 3 13 0 16M12 4c-3 3-3 13 0 16"/>{% endif %}
+</svg>
+{% endmacro %}
+
+{% macro stone(i, tag='h3') %}
+<div class="stone stone-{{ i.status }}">
+  <div class="slab">
+    <span class="enamel">{{ icon(i.category) }}</span>
+    <{{ tag }} class="stone-name{% if i.name|length > 9 %} long{% endif %}">{{ i.name }}{% if i.notice %}*{% endif %}</{{ tag }}>
+    <p class="stone-years">{{ i.years }}</p>
+    {% if i.epitaph %}<p class="epitaph">{{ i.epitaph }}</p>{% endif %}
+  </div>
+  {% if i.status == 'blocked' %}<span class="tape" aria-hidden="true"></span>{% endif %}
+  {% if i.status == 'returned' %}<svg class="crack" viewBox="0 0 200 260" preserveAspectRatio="none" aria-hidden="true"><path d="M128 0l-14 34 17 22-24 30 10 14"/></svg>
+  <svg class="sprout" viewBox="0 0 60 70" aria-hidden="true"><path d="M30 70V30" stroke="#4c7a3d" stroke-width="4" fill="none"/><path d="M30 42C10 44 4 30 4 18c16 0 26 8 26 24zM30 32C30 14 42 6 57 6c0 16-10 26-27 26z" fill="#6fa353"/></svg>{% endif %}
+  {% if i.status == 'left' %}<svg class="case" viewBox="0 0 70 56" aria-hidden="true"><path d="M24 12V4h22v8" fill="none" stroke="#5b3a22" stroke-width="5"/><rect x="2" y="12" width="66" height="42" rx="5" fill="#96613a"/><path d="M15 12v42M55 12v42" stroke="#6d4327" stroke-width="5"/></svg>{% endif %}
+</div>
+{% endmacro %}
+
+{% macro plot(i, root) %}
+<li class="plot" data-status="{{ i.status }}" data-find="{{ (i.name ~ ' ' ~ i.owner ~ ' ' ~ i.category_name)|lower }}">
+  <a href="{{ root }}service/{{ i.slug }}/">
+    {{ stone(i) }}
+    <span class="plate"><b class="s-{{ i.status }}">{{ i.status_name }}{% if i.partial %} частично{% endif %}</b></span>
+  </a>
+</li>
+{% endmacro %}

@@ -1,0 +1,16 @@
+name: Telega
+category: messenger
+owner: Telega
+epitaph: "Колесо отвалилось"
+summary: >-
+  Неофициальное приложение для Telegram стало популярным после ограничений самого мессенджера. Разработчики объяснили закрытие тем, что не могут выполнить все требования и обеспечить полную локализацию. В апреле приложение удалила из своего магазина Apple.
+events:
+  - date: 2026-06-26
+    type: announced
+    text: "Разработчики сообщили о закрытии."
+    sources: [https://www.kommersant.ru/doc/8777820, https://habr.com/ru/news/1052234/]
+  - date: 2026-07-01
+    type: closed
+    text: "Проект прекратил работу."
+    sources: [https://habr.com/ru/news/1052578/]
+checked: 2026-12-22

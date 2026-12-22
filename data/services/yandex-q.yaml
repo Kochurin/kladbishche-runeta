@@ -1,0 +1,17 @@
+name: Яндекс Кью
+category: search
+owner: Яндекс
+epitaph: "Вопросов больше нет"
+summary: >-
+  Сервис вопросов и ответов вырос из TheQuestion и «Знатоков». Яндекс не стал его удалять, а заморозил: старые ответы можно читать, новые писать нельзя. Сам сервис назвал это «музеем контента».
+events:
+  - date: 2023-05-29
+    type: announced
+    text: "Команда сервиса предупредила о переходе в режим чтения."
+    sources: [https://habr.com/ru/news/738386/]
+  - date: 2023-06-28
+    type: closed
+    partial: true
+    text: "Дата, с которой в «Кью» нельзя публиковать новое."
+    sources: [https://habr.com/ru/news/738386/, https://vc.ru/services/710037-yandeks-reshil-zamorozit-servis-voprosov-i-otvetov-yandeks-kyu-on-budet-dostupen-dlya-chteniya-kak-arhiv]
+checked: 2026-12-22

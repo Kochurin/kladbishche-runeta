@@ -1,0 +1,17 @@
+name: Яндекс Объявления
+category: other
+owner: Яндекс
+epitaph: "Снято с публикации"
+born: {year: 2020, source: https://vc.ru/services/342157-yandeks-cherez-god-posle-zapuska-zakroet-servis-po-prodazhe-i-obmenu-tovarov-obyavleniya}
+summary: >-
+  Конкурент «Авито» от Яндекса прожил чуть больше года. Компания объяснила закрытие тем, что решила сосредоточиться на других сервисах.
+events:
+  - date: 2021-12-30
+    type: announced
+    text: "Яндекс запретил публиковать и редактировать объявления."
+    sources: [https://vc.ru/services/342157-yandeks-cherez-god-posle-zapuska-zakroet-servis-po-prodazhe-i-obmenu-tovarov-obyavleniya]
+  - date: 2022-01-17
+    type: closed
+    text: "День, с которого сервис, по объявлению Яндекса, недоступен."
+    sources: [https://vc.ru/services/342157-yandeks-cherez-god-posle-zapuska-zakroet-servis-po-prodazhe-i-obmenu-tovarov-obyavleniya, https://habr.com/ru/news/598951/]
+checked: 2026-12-22

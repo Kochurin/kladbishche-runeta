@@ -1,0 +1,16 @@
+name: Apple Pay
+category: money
+owner: Apple
+epitaph: "Приложите другую карту"
+summary: >-
+  Оплата с iPhone отключалась в два шага. Сначала перестали работать карты Visa и Mastercard, а через две недели Apple отказалась и от карт «Мир».
+events:
+  - date: 2022-03-10
+    type: note
+    text: "Apple Pay перестал работать с российскими картами Visa и Mastercard."
+    sources: [https://habr.com/ru/news/654917/]
+  - date: 2022-03-25
+    type: left
+    text: "НСПК сообщила, что Apple приостанавливает поддержку карт «Мир». Уже добавленные карты должны были отключиться в ближайшие дни."
+    sources: [https://www.kommersant.ru/doc/5272536]
+checked: 2026-12-22

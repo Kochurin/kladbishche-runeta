@@ -1,0 +1,13 @@
+name: Спутник
+category: search
+owner: Ростелеком
+epitaph: "Сошёл с орбиты"
+born: {year: 2014, source: https://www.interfax.ru/russia/724987}
+summary: >-
+  Национальный поисковик «Ростелекома» обошёлся примерно в 580 млн рублей на запуске, но не занял и 1% рынка. Компания-разработчик заявила, что продолжит работать над другими продуктами.
+events:
+  - date: 2020-09-08
+    type: closed
+    text: "Стало известно о закрытии: с главной страницы исчезла строка поиска."
+    sources: [https://www.interfax.ru/russia/724987, https://habr.com/ru/articles/518204/]
+checked: 2026-12-22

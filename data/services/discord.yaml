@@ -1,0 +1,17 @@
+name: Discord
+category: messenger
+owner: Discord
+epitaph: Вышел из голосового канала
+summary: >-
+  Главное место для голосового общения у геймеров. Роскомнадзор объяснил блокировку нарушением требований
+  к организаторам распространения информации и размещением противоправных материалов.
+events:
+  - date: 2024-10-08
+    type: blocked
+    text: Роскомнадзор ограничил доступ к Discord на территории России.
+    sources: [https://www.vedomosti.ru/technology/news/2024/10/08/1067388-rkn-messendzher, https://habr.com/ru/news/973476/]
+  - date: 2024-10-15
+    type: note
+    text: Роскомнадзор повторил, что не видит оснований для снятия ограничений.
+    sources: [https://www.interfax.ru/russia/986851]
+checked: 2026-12-22

@@ -1,0 +1,17 @@
+name: TikTok
+category: video
+owner: ByteDance
+epitaph: "Лента остановилась"
+summary: >-
+  После принятия закона о фейках TikTok сам отключил в России прямые эфиры, загрузку новых видео и показ роликов из других стран. Личные сообщения продолжили работать, поэтому уход считаем неполным.
+events:
+  - date: 2022-03-06
+    type: left
+    partial: true
+    text: "TikTok приостановил в России эфиры и загрузку новых видео."
+    sources: [https://habr.com/ru/news/654605/, https://www.kommersant.ru/doc/5249513]
+  - date: 2022-07-14
+    type: note
+    text: "Компания сообщила, что не собирается снимать ограничения."
+    sources: [https://www.kommersant.ru/doc/5459975]
+checked: 2026-12-22

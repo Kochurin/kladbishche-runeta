@@ -1,0 +1,12 @@
+name: SoundCloud
+category: music
+owner: SoundCloud
+epitaph: "Без звука"
+summary: >-
+  Площадку для музыки и подкастов заблокировали по требованию Генпрокуратуры. Роскомнадзор заявил, что сервис не удалил материалы, которые ведомство считает недостоверными сведениями о военной операции на Украине.
+events:
+  - date: 2022-10-01
+    type: blocked
+    text: "Сайт SoundCloud внесли в реестр запрещённой информации."
+    sources: [https://habr.com/ru/news/691084/, https://www.interfax.ru/russia/865880]
+checked: 2026-12-22

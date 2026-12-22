@@ -1,0 +1,16 @@
+name: Airbnb
+category: travel
+owner: Airbnb
+epitaph: "Ключи под ковриком"
+summary: >-
+  Сервис аренды жилья закрыл для россиян и белорусов бронирование не только дома, но и за границей. От объявления до отключения прошёл ровно месяц.
+events:
+  - date: 2022-03-04
+    type: announced
+    text: "Глава Airbnb Брайан Чески сообщил о приостановке работы в России и Белоруссии."
+    sources: [https://www.interfax.ru/russia/826177]
+  - date: 2022-04-04
+    type: left
+    text: "Гости из России и Белоруссии больше не могут оформить бронирование."
+    sources: [https://www.kommersant.ru/doc/5293784]
+checked: 2026-12-22

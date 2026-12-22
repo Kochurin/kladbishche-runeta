@@ -1,0 +1,16 @@
+name: Skype
+category: messenger
+owner: Microsoft
+epitaph: Соединение прервано
+born: {year: 2003, source: https://habr.com/ru/articles/907120/}
+summary: >-
+  Программа, название которой стало словом «созвониться». Microsoft купила её в 2011 году за 8,5 млрд долларов,
+  а через 14 лет закрыла во всём мире и перевела пользователей в бесплатную версию Teams.
+events:
+  - date: 2025-05-05
+    type: closed
+    text: Microsoft отключила Skype и направила пользователей в Teams Free.
+    sources: [https://habr.com/ru/articles/907120/, https://habr.com/ru/news/906836/]
+replacements:
+  - {name: Microsoft Teams, note: туда Microsoft перенесла контакты и чаты}
+checked: 2026-12-22

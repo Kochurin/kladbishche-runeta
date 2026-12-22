@@ -1,0 +1,23 @@
+name: LinkedIn
+category: social
+owner: Microsoft
+epitaph: Открыт к предложениям
+summary: >-
+  Деловая соцсеть стала первым крупным международным сервисом, который заблокировали в России за нарушение
+  закона о персональных данных: он требует хранить данные россиян внутри страны.
+events:
+  - date: 2016-08-04
+    type: announced
+    text: Таганский суд Москвы удовлетворил требование Роскомнадзора к LinkedIn.
+    sources: [https://www.interfax.ru/russia/537411]
+  - date: 2016-11-17
+    type: blocked
+    text: Роскомнадзор начал блокировку соцсети.
+    sources: [https://www.kommersant.ru/doc/8251826, https://habr.com/ru/news/973476/]
+  - date: 2017-03-07
+    type: note
+    text: LinkedIn сообщила, что договориться с Роскомнадзором о разблокировке не удалось.
+    sources: [https://www.interfax.ru/russia/552637]
+replacements:
+  - {name: hh.ru, note: для поиска работы}
+checked: 2026-12-22

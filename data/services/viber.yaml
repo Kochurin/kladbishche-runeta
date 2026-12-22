@@ -1,0 +1,18 @@
+name: Viber
+category: messenger
+owner: Rakuten
+epitaph: Был в сети давно
+born: {year: 2010, source: https://www.interfax.ru/russia/997630}
+summary: >-
+  Мессенджер японского холдинга Rakuten. В 2022 году он открыл в России представительство по закону
+  о «приземлении», но в конце 2024 года его всё равно заблокировали.
+events:
+  - date: 2022-01
+    type: note
+    text: Владелец Viber открыл представительство в России.
+    sources: [https://www.interfax.ru/russia/997630]
+  - date: 2024-12-13
+    type: blocked
+    text: Роскомнадзор ограничил доступ, сославшись на нарушение требований к организаторам распространения информации.
+    sources: [https://www.interfax.ru/russia/997630]
+checked: 2026-12-22

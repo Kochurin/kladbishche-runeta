@@ -1,0 +1,17 @@
+name: Adobe
+category: work
+owner: Adobe
+epitaph: "Сохранить изменения?"
+summary: >-
+  Разработчик Photoshop и Illustrator остановил все новые продажи в России. Уже оформленные подписки доработали до конца срока, продлить их нельзя. Скачивать программы позже снова разрешили, но подписку продавать не начали.
+events:
+  - date: 2022-03-05
+    type: left
+    partial: true
+    text: "Стало известно, что Adobe прекращает новые продажи в России и закрывает государственным СМИ доступ к облачным сервисам."
+    sources: [https://www.kommersant.ru/doc/5249308, https://vc.ru/services/375757-kompaniya-adobe-prekrashaet-vse-novye-prodazhi-produktov-i-uslug-v-rossii]
+  - date: 2023-01-31
+    type: note
+    text: "Программы Creative Cloud снова можно скачать из России, продажа подписок не возобновилась."
+    sources: [https://www.kommersant.ru/doc/5797298]
+checked: 2026-12-22

@@ -1,0 +1,9 @@
+{% extends 'base.html' %}{% from 'macros.html' import plot %}
+{% block title %}{{ title }} | {{ site.title }}{% endblock %}
+{% block description %}{{ intro }} {{ items[:5]|map(attribute='name')|join(', ') }}: даты, причины и источники.{% endblock %}
+{% block main %}
+<section class="hero small"><h1>{{ title }}</h1><p>{{ intro }}</p></section>
+<ul class="yard">{% for i in items %}{{ plot(i, root) }}{% endfor %}</ul>
+<section class="list"><h2>Коротко</h2><ul>{% for i in items %}<li><a href="{{ root }}service/{{ i.slug }}/">{{ i.headline }}</a></li>{% endfor %}</ul></section>
+<nav class="alleys" aria-label="Подборки"><h2>Аллеи</h2><ul>{% for h in hubs %}<li><a href="{{ root }}{{ h[0] }}"{% if h[0] == path %} aria-current="page"{% endif %}>{{ h[4] }}</a> {{ h[3]|length }}</li>{% endfor %}</ul></nav>
+{% endblock %}

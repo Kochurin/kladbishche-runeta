@@ -1,0 +1,13 @@
+name: Facebook
+category: social
+owner: Meta
+epitaph: "Статус: всё сложно"
+notice: Компания Meta признана в России экстремистской организацией и запрещена.
+summary: >-
+  Роскомнадзор назвал блокировку ответом на ограничения против российских СМИ: с октября 2020 года ведомство насчитало 26 таких случаев. Через десять дней вслед за Facebook заблокировали Instagram.
+events:
+  - date: 2022-03-04
+    type: blocked
+    text: "Роскомнадзор объявил о блокировке Facebook в ответ на ограничение доступа к российским СМИ."
+    sources: [https://www.kommersant.ru/doc/5240952, https://habr.com/ru/news/654473/, https://habr.com/ru/news/973476/]
+checked: 2026-12-22

@@ -1,0 +1,24 @@
+name: YouTube
+category: video
+owner: Google
+epitaph: "Видео недоступно"
+summary: >-
+  Видеохостинг ограничивали постепенно. С августа 2024 года он почти перестал работать в сетях российских провайдеров, а в феврале 2026 года его домен исчез из национальной системы доменных имён.
+events:
+  - date: 2024-08
+    type: note
+    text: "Работа YouTube в сетях российских провайдеров практически остановилась."
+    sources: [https://habr.com/ru/news/973476/, https://habr.com/ru/news/994908/]
+  - date: 2026-02-10
+    type: blocked
+    text: "Домен youtube.com пропал с DNS-серверов Роскомнадзора, пользователи сообщили о полной недоступности."
+    sources: [https://www.kommersant.ru/doc/8420833, https://habr.com/ru/news/994908/]
+  - date: 2026-03-31
+    type: note
+    text: "Мосгорсуд оставил в силе прекращение дела по иску против ограничений YouTube."
+    sources: [https://www.interfax.ru/digital/1081133]
+  - date: 2026-12-14
+    type: note
+    text: "Ограничения сохраняются: ФАС подтвердила, что с 1 января 2027 года реклама на YouTube будет считаться незаконной."
+    sources: [https://www.kommersant.ru/doc/9184932, https://www.interfax.ru/russia/1135469]
+checked: 2026-12-22

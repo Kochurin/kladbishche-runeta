@@ -1,0 +1,17 @@
+name: Roblox
+category: games
+owner: Roblox Corporation
+epitaph: Респаун
+summary: >-
+  Игровая платформа пробыла под блокировкой чуть больше полугода и вернулась. Минцифры сообщило, что компания
+  выполнила требования закона, в том числе ограничила доступ к играм по возрасту.
+events:
+  - date: 2025-12-03
+    type: blocked
+    text: Роскомнадзор ограничил доступ из-за распространения запрещённых материалов.
+    sources: [https://habr.com/ru/news/973476/, https://habr.com/ru/news/1046159/]
+  - date: 2026-06-10
+    type: returned
+    text: Минцифры сообщило, что сервис снова доступен на всей территории России.
+    sources: [https://www.interfax.ru/digital/1095228, https://habr.com/ru/news/1046159/]
+checked: 2026-12-22

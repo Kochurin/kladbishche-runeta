@@ -1,0 +1,4 @@
+title: Кладбище рунета
+# Если base_url пуст, страницы закрыты от поисковиков
+base_url: "https://kochurin.github.io/kladbishche-runeta"   # например https://example.ru
+repo: "https://github.com/Kochurin/kladbishche-runeta"       # например https://github.com/организация/репозиторий

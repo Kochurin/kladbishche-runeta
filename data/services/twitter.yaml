@@ -1,0 +1,16 @@
+name: X (Twitter)
+category: social
+owner: X Corp.
+epitaph: "Птичка улетела"
+summary: >-
+  Соцсеть сначала замедляли: впервые в марте 2021 года, потом снова 1 марта 2022 года. Через три дня после второго замедления её заблокировали. Тогда она ещё называлась Twitter.
+events:
+  - date: 2021-03-10
+    type: note
+    text: "Роскомнадзор начал замедлять Twitter."
+    sources: [https://habr.com/ru/news/654473/, https://habr.com/ru/news/973476/]
+  - date: 2022-03-04
+    type: blocked
+    text: "Соцсеть заблокирована, следует из данных Роскомнадзора. Решение Генпрокуратуры датировано 24 февраля."
+    sources: [https://www.interfax.ru/russia/826411, https://habr.com/ru/news/654473/]
+checked: 2026-12-22

@@ -1,0 +1,21 @@
+name: Spotify
+category: music
+owner: Spotify
+epitaph: Доиграл и ушёл
+summary: >-
+  Музыкальный сервис проработал в России меньше двух лет. Компания объяснила уход законом о фейках
+  о действиях армии. За пределами России Spotify работает.
+events:
+  - date: 2022-03-25
+    type: announced
+    text: Spotify объявил о прекращении работы в России из-за нового закона.
+    sources: [https://www.vedomosti.ru/business/news/2022/04/07/917080-spotify-perestanet-rabotat-s-11-aprelya]
+  - date: 2022-04-11
+    type: left
+    text: Сервис полностью приостановил работу для пользователей из России.
+    sources: [https://habr.com/ru/news/660157/, https://www.interfax.ru/russia/835451]
+replacements:
+  - {name: Яндекс Музыка}
+  - {name: VK Музыка}
+  - {name: Звук}
+checked: 2026-12-22

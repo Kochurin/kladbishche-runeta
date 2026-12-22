@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{% endblock %}</title>
+<meta name="description" content="{% block description %}{% endblock %}">
+<meta name="theme-color" content="#d5dedd">
+<link rel="icon" href="{{ root }}icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{ root }}style.css">
+{% if base and path != '404.html' %}
+<link rel="canonical" href="{{ base }}/{{ path }}">
+<meta property="og:url" content="{{ base }}/{{ path }}">
+<meta property="og:image" content="{{ base }}/og/{% block og %}index{% endblock %}.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+{% else %}
+<meta name="robots" content="noindex">
+{% endif %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+{% block head %}{% endblock %}
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top">
+  <a class="brand" href="{{ root }}">{{ site.title }}</a>
+  <nav aria-label="Основное"><a href="{{ root }}about/">Правила и статусы</a>{% if site.repo %}<a href="{{ site.repo }}/issues/new?template=nadgrobie.yml">Предложить надгробие</a>{% endif %}</nav>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer>
+  {% for n in notices %}<p>* {{ n }}</p>{% endfor %}
+  <p>Справочный проект. Он не связан с названными сервисами, названия принадлежат их владельцам.</p>
+  <p><a href="{{ root }}data.json">Все данные в JSON</a>{% if site.repo %} · <a href="{{ site.repo }}">Исходники на GitHub</a>{% endif %}</p>
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

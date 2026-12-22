@@ -1,0 +1,13 @@
+name: Figma
+category: work
+owner: Figma
+epitaph: "Доступ только для просмотра"
+summary: >-
+  Редактор интерфейсов начал замораживать аккаунты российских компаний под санкциями США и ЕС и остановил продажи в стране. Личные аккаунты Figma обещала сохранить, поэтому уход неполный.
+events:
+  - date: 2022-03-09
+    type: left
+    partial: true
+    text: "Figma сообщила о заморозке корпоративных аккаунтов и остановке продаж в России."
+    sources: [https://vc.ru/services/377099-figma-zamorozit-korporativnye-rossiiskie-akkaunty-i-priostanovit-vse-prodazhi-v-strane]
+checked: 2026-12-22

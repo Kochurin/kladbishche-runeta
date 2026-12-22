@@ -1,0 +1,6 @@
+dist/
+__pycache__/
+graphify-out/
+CLAUDE.md
+.graphifyignore
+.claude/

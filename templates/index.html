@@ -1,0 +1,23 @@
+{% extends 'base.html' %}{% from 'macros.html' import plot %}
+{% block title %}Кладбище рунета: что ушло, закрылось и заблокировано в России{% endblock %}
+{% block description %}Сервисы, которые ушли из России, закрылись, были заблокированы или вернулись. Даты, причины, замены и ссылка на источник у каждого события.{% endblock %}
+{% block main %}
+<section class="hero">
+  <h1>Кладбище рунета</h1>
+  <p>Здесь лежат сервисы, которые закрылись, ушли из России или были заблокированы. У каждой даты есть источник.</p>
+  <a class="today" id="today" hidden></a>
+</section>
+<form class="tools" id="tools" role="search" hidden>
+  <fieldset><legend class="sr">Статус</legend>
+    <label><input type="radio" name="s" value="" checked><span>Все <i>{{ items|length }}</i></span></label>
+    {% for k, n in statuses.items() %}<label><input type="radio" name="s" value="{{ k }}"><span>{{ {'closed':'Закрылись','left':'Ушли','blocked':'Заблокированы','returned':'Вернулись'}[k] }} <i>{{ counts[k] }}</i></span></label>
+    {% endfor %}
+  </fieldset>
+  <label class="find"><span class="sr">Найти сервис</span><input type="search" id="q" placeholder="Найти сервис" autocomplete="off"></label>
+</form>
+<p class="sr" id="found" role="status"></p>
+<ul class="yard" id="yard">{% for i in items %}{{ plot(i, root) }}{% endfor %}</ul>
+<p class="empty" id="empty" hidden>Такого сервиса здесь пока нет.{% if site.repo %} <a href="{{ site.repo }}/issues/new?template=nadgrobie.yml">Предложить надгробие</a>{% endif %}</p>
+<nav class="alleys" aria-label="Подборки"><h2>Аллеи</h2><ul>{% for h in hubs %}<li><a href="{{ h[0] }}">{{ h[4] }}</a> {{ h[3]|length }}</li>{% endfor %}</ul></nav>
+{% endblock %}
+{% block scripts %}<script id="days" type="application/json">{{ days|json }}</script><script src="app.js"></script>{% endblock %}

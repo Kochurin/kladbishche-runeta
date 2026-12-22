@@ -1,0 +1,20 @@
+name: Upwork
+category: work
+owner: Upwork
+epitaph: "Контракт завершён"
+summary: >-
+  Крупная биржа фриланса дала пользователям из России и Белоруссии меньше двух месяцев, чтобы закончить работу. Уход обошёлся компании в незапланированные расходы, из-за него она отозвала прогноз на год.
+events:
+  - date: 2022-03-07
+    type: announced
+    text: "Upwork объявила о приостановке работы в России и Белоруссии."
+    sources: [https://www.kommersant.ru/doc/5249714]
+  - date: 2022-05-01
+    type: left
+    text: "Дата, с которой решение вступает в силу полностью."
+    sources: [https://www.kommersant.ru/doc/5249714, https://habr.com/ru/news/654671/]
+  - date: 2022-06-02
+    type: note
+    text: "Пользователи из России и Белоруссии получили письма о блокировке аккаунтов. При переезде в другую страну доступ обещали вернуть."
+    sources: [https://vc.ru/services/434786-krupneishaya-frilans-birzha-upwork-zablokirovala-akkaunty-polzovatelei-iz-rossii-i-belarusi]
+checked: 2026-12-22

@@ -1,0 +1,21 @@
+name: Netflix
+category: video
+owner: Netflix
+epitaph: Вы ещё смотрите?
+summary: >-
+  Онлайн-кинотеатр сам приостановил работу в России в марте 2022 года. Действующие подписки дождались
+  конца оплаченного срока, после чего сайт и приложение перестали открываться. За пределами России сервис работает.
+events:
+  - date: 2022-03-06
+    type: announced
+    text: Netflix объявил о приостановке работы в России.
+    sources: [https://vc.ru/services/376148-netflix-obyavil-o-priostanovke-raboty-v-rossii]
+  - date: 2022-05-27
+    type: left
+    text: Сайт и приложение перестали открываться у пользователей из России. 30 мая компания подтвердила отключение.
+    sources: [https://kommersant.ru/amp/5380017, https://www.vedomosti.ru/technology/news/2022/05/30/924229-netflix-rossii]
+replacements:
+  - {name: Кинопоиск}
+  - {name: Иви}
+  - {name: Okko}
+checked: 2026-12-22

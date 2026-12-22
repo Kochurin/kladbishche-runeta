@@ -1,0 +1,20 @@
+name: ICQ
+category: messenger
+owner: VK
+epitaph: «О-оу!» больше не прозвучит
+born: {year: 1996, source: https://www.kommersant.ru/doc/6791636}
+summary: >-
+  Мессенджер с цветком и номерами вместо имён, с которого для многих начиналось общение в сети.
+  VK владела им с 2010 года и закрыла, чтобы сосредоточиться на «VK Мессенджере» и VK WorkSpace.
+events:
+  - date: 2024-05-24
+    type: announced
+    text: VK объявила, что ICQ прекратит работу с 26 июня.
+    sources: [https://www.interfax.ru/business/962194]
+  - date: 2024-06-26
+    type: closed
+    text: Серверы отключены. Войти нельзя ни на сайте, ни в приложениях, сообщения не передаются.
+    sources: [https://habr.com/ru/news/824518/]
+replacements:
+  - {name: VK Мессенджер, note: его назвала сама VK}
+checked: 2026-12-22

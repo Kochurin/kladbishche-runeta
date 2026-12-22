@@ -1,0 +1,64 @@
+# Сюда вносим домены, ссылки на которые не принимаем: ссылка на материалы организации,
+# признанной в России нежелательной, может обернуться штрафом.
+# Сверено 22.12.2026 с перечнем организаций. Домены подобраны вручную, самые вероятные как источник новостей.
+# Полный перечень ведёт Минюст, новый источник в pull request проверяем по нему.
+- meduza.io
+- themoscowtimes.com
+- moscowtimes.ru
+- novayagazeta.eu
+- theins.ru
+- theins.info
+- theins.press
+- istories.media
+- proekt.media
+- bellingcat.com
+- occrp.org
+- ridl.io
+- tvrain.tv
+- tvrain.ru
+- tvrain.com
+- svoboda.org
+- rferl.org
+- currenttime.tv
+- severreal.org
+- sibreal.org
+- idelreal.org
+- kavkazr.com
+- krymr.com
+- radiosvoboda.org
+- azattyq.org
+- azattyk.org
+- dw.com
+- helpdesk.media
+- doxa.team
+- doxajournal.ru
+- sotaproject.com
+- sota.vision
+- dekoder.org
+- carnegieendowment.org
+- carnegie.ru
+- belsat.eu
+- vot-tak.tv
+- thebarentsobserver.com
+- echofm.online
+- chronicles.media
+- arctida.io
+- eurasianet.org
+- newsader.com
+- theepochtimes.com
+- epochtimes.ru
+- gijn.org
+- correctiv.org
+- iwpr.net
+- raamoprusland.nl
+- rsf.org
+- cpj.org
+- amnesty.org
+- hrw.org
+- article19.org
+- freedomhouse.org
+- transparency.org
+- greenpeace.org
+- golosinfo.org
+# Иноагент, а не нежелательная организация. Нужна маркировка, поэтому берём другой источник
+- zona.media

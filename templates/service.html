@@ -1,0 +1,29 @@
+{% extends 'base.html' %}{% from 'macros.html' import plot, stone %}
+{% block title %}Что случилось с {{ i.name }} в России: даты и причина{% endblock %}
+{% block description %}{{ i.headline }}. {{ i.summary }}{% endblock %}
+{% block og %}{{ i.slug }}{% endblock %}
+{% block head %}{% if base %}<script type="application/ld+json">{{ {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':site.title,'item':base ~ '/'},{'@type':'ListItem','position':2,'name':i.name,'item':base ~ '/' ~ path}]}|json }}</script>{% endif %}{% endblock %}
+{% block main %}
+<article class="grave">
+  <div class="grave-stone">{{ stone(i, 'p') }}</div>
+  <div class="grave-text">
+    <h1>Что случилось с {{ i.name }}{% if i.notice %}*{% endif %}</h1>
+    <p class="verdict s-{{ i.status }}">{{ i.headline }}</p>
+    <p class="lead">{{ i.summary }}</p>
+    {% if i.notice %}<p class="notice">* {{ i.notice }}</p>{% endif %}
+    <h2>Хронология</h2>
+    <ol class="line">
+      {% if i.born %}<li><time>{{ i.born.year|human }}</time><p>Сервис появился.</p><p class="src"><a href="{{ i.born.source }}" rel="nofollow noopener">{{ i.born.source|host }}</a></p></li>{% endif %}
+      {% for e in i.events %}<li{% if e.status_name %} class="key s-{{ e.type }}"{% endif %}><time datetime="{{ e.date }}">{{ e.human }}</time>{% if e.status_name %} <b>{{ e.status_name }}{% if e.partial %} частично{% endif %}</b>{% endif %}<p>{{ e.text }}</p><p class="src">{% for u in e.sources %}<a href="{{ u }}" rel="nofollow noopener">{{ u|host }}</a>{% endfor %}</p></li>
+      {% endfor %}
+    </ol>
+    {% if i.replacements %}<h2>Чем заменить</h2><ul class="swap">{% for r in i.replacements %}<li>{{ r.name }}{% if r.note %} <small>{{ r.note }}</small>{% endif %}</li>{% endfor %}</ul>{% endif %}
+    <p class="meta">Источники открывали {{ i.checked|human }}.{% if site.repo %} <a href="{{ site.repo }}/edit/main/data/services/{{ i.slug }}.yaml">Исправить запись</a>{% endif %}</p>
+    <button class="share" type="button" data-title="{{ i.headline }}" hidden>Поделиться</button>
+  </div>
+</article>
+{% if related %}<section class="near"><h2>Соседние участки</h2><ul class="yard">{% for r in related %}{{ plot(r, root) }}{% endfor %}</ul></section>{% endif %}
+<nav class="alleys" aria-label="Подборки"><ul>
+{% for p, n in [('status/' ~ i.status ~ '/', i.status_name), ('category/' ~ i.category ~ '/', i.category_name), ('year/' ~ i.year ~ '/', i.year)] if p in links %}<li><a href="{{ root }}{{ p }}">{{ n }}</a></li>{% endfor %}</ul></nav>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}app.js"></script>{% endblock %}

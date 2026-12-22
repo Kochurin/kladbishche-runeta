@@ -1,0 +1,12 @@
+name: PlayStation Store
+category: games
+owner: Sony
+epitaph: "Игра на паузе"
+summary: >-
+  Sony закрыла магазин игр для PlayStation в России одновременно с остановкой продаж консолей. Компания открыто заявила о несогласии с действиями России на Украине.
+events:
+  - date: 2022-03
+    type: left
+    text: "Sony приостановила продажи консолей и игр и закрыла PlayStation Store в России."
+    sources: [https://habr.com/ru/news/654965/, https://www.vedomosti.ru/business/news/2022/03/10/912823-sony-nintendo-priostanovili-postavki]
+checked: 2026-12-22

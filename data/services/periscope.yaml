@@ -1,0 +1,16 @@
+name: Periscope
+category: video
+owner: Twitter
+epitaph: "Эфир окончен"
+summary: >-
+  Приложение для прямых трансляций закрыла его владелица, компания Twitter: зрителей становилось меньше, а поддержка дорожала. Основные функции перенесли в Twitter, а публичные записи обещали оставить в веб-архиве.
+events:
+  - date: 2020-12-15
+    type: announced
+    text: "В Periscope отключили создание новых аккаунтов."
+    sources: [https://www.interfax.ru/world/741469]
+  - date: 2021-03-31
+    type: closed
+    text: "Последний день работы приложения."
+    sources: [https://vc.ru/social/228379-twitter-zakryl-prilozhenie-dlya-pryamyh-translyacii-periscope, https://www.interfax.ru/world/741469]
+checked: 2026-12-22

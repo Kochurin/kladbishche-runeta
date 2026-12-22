@@ -1,0 +1,18 @@
+name: Snapchat
+category: social
+owner: Snap
+epitaph: Исчез после просмотра
+born: {year: 2011, source: https://www.interfax.ru/digital/1061508}
+summary: >-
+  Приложение с исчезающими фото и видео. О блокировке Роскомнадзор рассказал только через восемь недель:
+  меры приняли 10 октября 2025 года, а сообщили о них 4 декабря.
+events:
+  - date: 2025-10-10
+    type: blocked
+    text: Роскомнадзор принял меры по блокировке, сославшись на вербовку, мошенничество и подготовку терактов через сервис.
+    sources: [https://www.interfax.ru/digital/1061508]
+  - date: 2025-12-04
+    type: note
+    text: Ведомство публично сообщило о блокировке.
+    sources: [https://www.interfax.ru/digital/1061508]
+checked: 2026-12-22

@@ -1,0 +1,16 @@
+name: Google+
+category: social
+owner: Google
+epitaph: "Вышел из круга"
+summary: >-
+  Соцсеть Google закрыли из-за непопулярности и проблем с защитой данных. Корпоративная версия продолжила работать для клиентов G Suite.
+events:
+  - date: 2018-10
+    type: announced
+    text: "Google объявила, что закроет соцсеть."
+    sources: [https://vc.ru/services/63288-google-zakryla-google-dlya-obychnyh-polzovatelei]
+  - date: 2019-04-02
+    type: closed
+    text: "Google+ закрылась для обычных пользователей."
+    sources: [https://vc.ru/services/63288-google-zakryla-google-dlya-obychnyh-polzovatelei, https://www.kommersant.ru/doc/3872809]
+checked: 2026-12-22

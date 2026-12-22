@@ -1,0 +1,13 @@
+name: Coursera
+category: work
+owner: Coursera
+epitaph: "Пересдача не назначена"
+summary: >-
+  Платформа онлайн-курсов прекратила сотрудничество с российскими вузами, среди которых были МФТИ, МГИМО, Новосибирский и Томский университеты, и ограничила россиянам доступ к платным курсам.
+events:
+  - date: 2022-03-05
+    type: left
+    partial: true
+    text: "Coursera сообщила о приостановке работы с российскими вузами и ограничении платных курсов."
+    sources: [https://www.interfax.ru/world/826541, https://www.kommersant.ru/doc/5249034]
+checked: 2026-12-22

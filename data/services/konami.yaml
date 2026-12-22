@@ -1,0 +1,16 @@
+name: Konami
+category: games
+owner: Konami
+epitaph: "Game over"
+summary: >-
+  Японский издатель игр решил отключить россиян и белорусов от своих серверов и единого аккаунта KONAMI ID. Это случилось через четыре года после массового ухода игровых компаний.
+events:
+  - date: 2026-05-17
+    type: announced
+    text: "Стало известно о решении Konami прекратить обслуживание игроков из России и Белоруссии."
+    sources: [https://www.kommersant.ru/doc/8670997]
+  - date: 2026-06-15
+    type: left
+    text: "Konami отключила игроков из России и Белоруссии от своих серверов."
+    sources: [https://habr.com/ru/news/1048454/]
+checked: 2026-12-22

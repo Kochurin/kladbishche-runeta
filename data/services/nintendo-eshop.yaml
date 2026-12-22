@@ -1,0 +1,17 @@
+name: Nintendo eShop
+category: games
+owner: Nintendo
+epitaph: "Ушёл на техобслуживание"
+summary: >-
+  Магазин игр для Switch перевели в режим обслуживания, когда платёжный провайдер перестал принимать рубли. Через год магазин частично открыли, а российское подразделение Nintendo решила закрыть.
+events:
+  - date: 2022-03-04
+    type: left
+    partial: true
+    text: "eShop в России перешёл в режим технического обслуживания."
+    sources: [https://www.vedomosti.ru/business/news/2022/03/10/912823-sony-nintendo-priostanovili-postavki, https://habr.com/ru/news/729070/]
+  - date: 2023-05-31
+    type: note
+    text: "Nintendo ограниченно возобновила работу eShop. Создавать новые аккаунты с регионом «Россия» по-прежнему нельзя."
+    sources: [https://www.vedomosti.ru/technology/news/2023/05/31/977938-nintendo-vozobnovlyaet-rabotu-eshop]
+checked: 2026-12-22
